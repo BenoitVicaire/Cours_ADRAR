@@ -1,0 +1,36 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn1 {
+  border-color: hotpink;
+  border: 3px solid;
+  border-radius: 12px;
+  font-size: 25px;
+  background-color: white;
+  color: hotpink;
+}
+.btn1:hover {
+  border-color: white;
+  border: 3px solid;
+  border-radius: 12px;
+  font-size: 25px;
+  background-color: hotpink;
+  color: white;
+}
+
+.test {
+  text-align: center;
+}
+.test h1 {
+  color: royalblue;
+}
+.test p {
+  color: red;
+}
+.test p#p1 {
+  color: royalblue;
+}/*# sourceMappingURL=style.css.map */

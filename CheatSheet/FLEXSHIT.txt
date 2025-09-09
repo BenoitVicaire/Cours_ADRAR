@@ -1,0 +1,10 @@
+Le truc qui ma aidé à comprendre perso c'est ca :
+flex direction c'est pour décider si tu met ta box en colonne ou en ligne
+Si t'es en ligne, ton axe principal c'est l'horizontal, et l'axe secondaire c'est le vertical.
+Si t'es en cologne c'est l'inverse : axe principal: vertical, axe secondaire:horizontal
+
+Flex wrap : retour a la ligne
+Flex-flow : flex-direction et flex-wrap en meme temps
+Justify-content: tu gere la position et l'espacement des tes items dans l'axe PRINCIPAL
+align-items : tu gere la position et l'espacement de tes item dans l'axe SECONDAIRE
+align-content : si tu as des element qui retourne a la ligne : si tu as plus d'element que ta box peux en contenir et que tu as le wrap, tu va avoir 2 ligne, align-content te permet de gerer le comportement de ces deux ligne l'une avec l'autre (si j'ai bien compris) 

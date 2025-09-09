@@ -1,0 +1,44 @@
+$couleur1: royalblue;
+$couleur2: red;
+
+
+@mixin bordure($border_color,$border_size,$border_radius){
+    border-color: $border_color;
+    border:$border_size solid ;
+    border-radius: $border_radius;
+}
+@mixin bouton($bg_color,$label_color,$label_size ){
+    font-size: $label_size;
+    background-color: $bg_color;
+    color: $label_color;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn1{
+    @include bordure(hotpink,3px,12px);
+    @include bouton(white,hotpink,25px);
+    &:hover{
+        @include bordure(white,3px,12px);
+        @include bouton(hotpink,white,25px);
+    }
+}
+
+
+.test {
+    text-align: center;
+    h1{
+        color: $couleur1;
+    }
+    p{
+        color: $couleur2;
+        &#p1{
+        color: $couleur1;
+        }
+    }
+    
+}

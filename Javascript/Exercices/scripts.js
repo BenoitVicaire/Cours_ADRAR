@@ -74,14 +74,141 @@
 //     console.log(dessin);
 // }
 
-// ------Exo 8------
-console.log("------Exo8------");
-function moyenne(tableau){
-    let somme=0
-    for(let i=0;i<tableau.length;i++){
-        somme=somme+tableau[i];
-    }
-    return somme/tableau.length
-}
-tableau8=[12,18,16,16,15]
-console.log(moyenne(tableau8))
+// // ------Exo 8------
+// console.log("------Exo8------");
+// function moyenne(tableau){
+//     let somme=0
+//     for(let i=0;i<tableau.length;i++){
+//         somme=somme+tableau[i];
+//     }
+//     return somme/tableau.length
+// }
+// tableau8=[12,18,16,16,15]
+// console.log(moyenne(tableau8))
+
+// ------Exo 9------
+// console.log("------Exo9------");
+// let mon_objet = {
+//     "clé_une":10,
+//     "clé_deux":5,
+//     "clé_trois":["valeur_trois","valeur_quatre"]
+// };
+
+// let afficher = "clé_deux";
+
+// console.log(mon_objet.clé_une);
+// console.log(mon_objet["clé_deux"]);
+// console.log(mon_objet [afficher]);
+// console.log(mon_objet.clé_trois[1]);
+
+// let voiture = {
+//     "nb_chevaux": 500,
+//     "vitesse_max": 450,
+//     "faiblesse": ["accélération","adhérence"]
+
+// };
+// console.log(voiture);
+// let afficher = "vitesse_max";
+// voiture.marque = "BMW";
+// console.log(voiture);
+// delete voiture.marque;
+// console.log(voiture)
+// console.log(voiture.hasOwnProperty("vitesse_max"));
+
+// const voiture = {
+//     "nb_chevaux": 500,
+//     "vitesse_max": 450,
+//     "faiblesse": ["accélération","adhérence"]
+
+// };
+// console.log(voiture);
+// let afficher = "vitesse_max";
+// voiture.marque = "BMW";
+// console.log(voiture);
+// delete voiture.marque;
+// console.log(voiture)
+// console.log(voiture.hasOwnProperty("vitesse_max"));
+
+// voiture.marque="peugeot"
+// voiture={ clé_random: 5}
+// console.log(voiture)
+
+// // ------Exo 10------
+// console.log("------Exo10------");
+
+// const voiture = {
+//     modele: "alpharomeo",
+//     id : "00001",
+//     couleur : "rouge",
+//     dimension : [2,4,1.50]
+// }
+
+// const marque = {
+//     nomination : "BMW",
+//     game : voiture
+// }
+// const société = {
+//     nomination : "pygmalion",
+//     sucursalle : marque
+// }
+// const corporation = {
+//     nomination : "illuminati",
+//     constituant : société
+// }
+// console.log(corporation)
+
+// ------Exo 11------
+// console.log("------Exo11------");
+// let var_un = "Peter Parker", var_deux = "Spidey", var_trois = "Mary_Juana" ;
+
+// console.log(`Salut! je suis ${var_un}, alias ${var_deux}! Vous n'auriez pas vu ma ${var_trois} par hasard?`)
+
+// ------Exo 12------
+// console.log("------Exo12------");
+
+// const voiture = {
+//     marque : "BMW",
+//     model : "Gt",
+//     vitesse_max : 300
+// }
+// const {marque,model : prix,vitesse_max} = voiture;
+// console.log(marque,prix,vitesse_max);
+
+// // ------Exo 13------
+// console.log("------Exo13------");
+
+// const notes = [12,17,8,9,11,15,14];
+// const [,,francais,,,,,math] = notes;
+// console.log(francais,math);
+
+// // ------Exo 14------
+// console.log("------Exo14------");
+// function melange(tab){
+//     for (var i=0; i<tab.length;i++){
+//         const random = Math.floor(Math.random() * tab.length);
+//         [tab[i],tab[random]]=[tab[random],tab[i]];
+//     }
+//     return tab;
+// }
+
+// console.log(melange([1,2,3,4,5,6]));
+
+// ------Exo 15------
+// console.log("------Exo15------");
+// const groupe1= ["José","Hélène","Nat"];
+// const groupe2= ["Chris","Nico","Joana"];
+
+// const liste = ["Didier",...groupe2, ...groupe1];
+// const liste2=[];
+// liste2 = liste;
+// liste2.push("Super");
+// console.log(liste);
+// console.log(liste2)
+
+// Partie sur le DOM
+ const titre = document.body.getElementsByTagName("h3");
+ const id = document.getElementById("mon_bel_ID");
+ const classe = document.body.getElementsByClassName("division1");
+ const titre2 = document.querySelector("h2"); 
+ const pudidee = document.querySelectorAll("h3")
+ console.log(pudidee);

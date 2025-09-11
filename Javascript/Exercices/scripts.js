@@ -206,9 +206,55 @@
 // console.log(liste2)
 
 // Partie sur le DOM
- const titre = document.body.getElementsByTagName("h3");
- const id = document.getElementById("mon_bel_ID");
- const classe = document.body.getElementsByClassName("division1");
- const titre2 = document.querySelector("h2"); 
- const pudidee = document.querySelectorAll("h3")
- console.log(pudidee);
+// const titre = document.body.getElementsByTagName("h3");
+// const id = document.getElementById("mon_bel_ID");
+// const classe = document.body.getElementsByClassName("division1");
+// const titre2 = document.querySelector("h2"); 
+// const pudidee = document.querySelectorAll("h3")
+// console.log(pudidee);
+
+// function ajoutTexte(pseudo, text){
+//     const newTxt = document.createElement("p");
+//     newTxt.innerHTML= `<strong>${pseudo}</strong>:${text}`;
+//     document.body.appendChild(newTxt);
+// }
+
+// ajoutTexte("José","Bauvais");
+// ajoutTexte("Jaque","Moineau");
+
+// // innerHTML
+// const txt= document.body.getElementsByTagName("p");
+// const texteTab = Array.from(txt);
+// texteTab.map(txt => txt.innerHTML = "LOL HACKED");
+
+// console.log(texteTab);
+
+// addEventListener
+// const paragraphe = document.body.querySelectorAll("p");
+// const liens = document.querySelectorAll("a");
+
+// liens[0].addEventListener("click", function() {
+//     for(let i=0;i<3;i++){
+//         paragraphe[i].classList.add("couleur");
+//     }
+// });
+// liens[1].addEventListener("click", function() {
+//     for(let i=0;i<3;i++){
+//         paragraphe[i].classList.remove("couleur");
+//     }
+// });
+// liens[2].addEventListener("click", function() {
+//     for(let i=0;i<3;i++){
+//         paragraphe[i].classList.toggle("couleur");
+//     }
+// });
+
+const link = document.querySelector("a");
+
+function monClic() {
+    console.log("Bonjour");
+    link.removeEventListener("click", monClic);
+}
+
+link.addEventListener("click", monClic);
+

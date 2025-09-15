@@ -1,0 +1,79 @@
+.container_main{
+    gap: 10px;
+    display: grid;
+    grid-template-columns: 60px 209px 60px;
+    grid-template-rows: auto 229px;
+    width: 500px;
+    margin: auto;
+}
+.container_visage_hair{
+    position: relative;
+    grid-column: 2;
+    grid-row: 2;
+}
+.color_buton{
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:20px ;
+
+    #black{
+        border: none;
+        width:60px;
+        height:60px;
+        background-color: black;
+    }
+    #blond{
+        border: none;
+        width:60px;
+        height:60px;
+        background-color: orange;
+    }
+    #turquoise{
+        border: none;
+        width:60px;
+        height:60px;
+        background-color: turquoise;
+    }
+}
+.visage{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    
+        img{
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+}
+
+.hair{
+    grid-column: 2;
+    grid-row: 2;
+
+        img{
+            position: absolute;
+            top: 0;
+            left: 0;
+            
+        }
+}
+#left{
+    margin-top: 45px;
+    
+
+    grid-row: 2;
+    grid-column: 1;
+    
+}
+#right{
+    margin-top: 45px;
+    
+    grid-row: 2;
+    grid-column: 3;
+}

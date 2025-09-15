@@ -249,12 +249,17 @@
 //     }
 // });
 
-const link = document.querySelector("a");
+// const link = document.querySelector("a");
 
-function monClic() {
-    console.log("Bonjour");
-    link.removeEventListener("click", monClic);
-}
+// function monClic(event) {
+//     event.preventDefault();
+//     console.log("Bonjour");
+//     link.removeEventListener("click", monClic);
+// }
 
-link.addEventListener("click", monClic);
+// link.addEventListener("click", monClic);
 
+// Keydown
+addEventListener("keydown", function(event) {
+    console.log(event.key);
+}) 

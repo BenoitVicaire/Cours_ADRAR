@@ -1,3 +1,5 @@
+const img = document.getElementById("hair_img")
+
 const hair= {
     black : {
         0 : "asset/img/hair-black-1.png",
@@ -16,7 +18,7 @@ const hair= {
     }
 
 }
-
+src`asset/img/hair-${current_hair_color}-${hair_style}`
 let current_hair_color="black";
 
 const black_hair_button= document.getElementById("black");
@@ -53,11 +55,10 @@ left_arrow_button.addEventListener("click",function(){
     
 })
 const right_arrow_button= document.getElementById("right");
-const img = document.getElementById("hair_img")
+
 right_arrow_button.addEventListener("click",function(){
     if (hair_style!=2){
         hair_style+=1;
-        // document.getElementById("hair_img").src =`${hair.current_hair_color[hair_style]}`
         img.setAttribute("src",hair[current_hair_color][hair_style])
         
     }
